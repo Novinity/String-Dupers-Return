@@ -1,12 +1,22 @@
 String Dupers Return Community License
-Version 1.0
+Version 1.1
 
 Copyright (c) 2026 Novinity ("Licensor")
 
 This license applies to the source code, compiled files, assets, and
-documentation of String Dupers Return (the "Mod"), and to any modified version of it
-(a "Modified Version"). The Mod and Modified Versions are together called
-the "Work".
+documentation of String Dupers Return (the "Mod"), in whole or in part and in
+any form, including source, compiled, decompiled, or obfuscated form.
+
+A "Modified Version" means any work that is based on, derived from, or
+contains any part of the Mod. This includes a changed copy of the Mod, a
+fork, a port to another Minecraft version or mod loader, a rewrite or
+translation that closely follows the Mod's code or structure, and any other
+project into which you copy code, assets, or other portions of the Mod.
+Copyright does not protect ideas, so independently written code that merely
+offers similar features is not a Modified Version.
+
+The Mod and Modified Versions are together called the "Work". Every
+reference in this license to the Work includes any portion of it.
 
 By using, copying, modifying, or distributing the Work, you accept this
 license. If you do not accept it, you have no permission to do any of those
