@@ -4,9 +4,9 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
 
-    <groupId>com.novinitymc</groupId>
+    <groupId>dev.novinity</groupId>
     <artifactId>StringDupersReturn</artifactId>
-    <version>1.0.12</version>
+    <version>1.0.13</version>
     <packaging>jar</packaging>
 
     <name>StringDupersReturn</name>
@@ -36,7 +36,7 @@
                     <relocations>
                         <relocation>
                             <pattern>org.bstats</pattern>
-                            <shadedPattern>com.novinitygames.stringDupersReturn</shadedPattern>
+                            <shadedPattern>dev.novinity.stringDupersReturn</shadedPattern>
                         </relocation>
                     </relocations>
                 </configuration>

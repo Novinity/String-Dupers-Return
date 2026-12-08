@@ -1,6 +1,6 @@
-package com.novinitygames.stringDupersReturn;
+package dev.novinity.stringDupersReturn;
 
-import com.novinitygames.stringDupersReturn.listener.BlockListeners;
+import dev.novinity.stringDupersReturn.listener.BlockListeners;
 import org.bstats.bukkit.Metrics;
 import org.bukkit.plugin.java.JavaPlugin;
 
