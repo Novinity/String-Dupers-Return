@@ -43,8 +43,6 @@ public class BlockListeners implements Listener {
                     tripwire.setPowered(false);
                     event.getToBlock().setBlockData(tripwire, true);
                     event.getToBlock().getState().update(true);
-                    // Play the sound every 5 ticks.
-                    event.getToBlock().getWorld().playSound(event.getToBlock().getLocation(), Sound.BLOCK_TRIPWIRE_CLICK_ON, 0.4f, 0.6f);
                 }
             }, 5L);
         } catch (Exception e) {

@@ -1,5 +1,5 @@
 name: StringDupersReturn
-version: '1.0.13'
+version: '1.0.14'
 main: dev.novinity.stringDupersReturn.StringDupersReturn
 api-version: '1.21'
 authors: [ Novinity ]
