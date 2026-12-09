@@ -1,4 +1,4 @@
-package com.novinitygames.stringdupersreturn;
+package dev.novinity.stringdupersreturn;
 
 import net.fabricmc.api.ModInitializer;
 

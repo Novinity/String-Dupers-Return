@@ -1,2 +1,187 @@
-Copyright (c) 2025 Novinity
-All rights reserved.
+String Dupers Return Community License
+Version 1.1
+
+Copyright (c) 2026 Novinity ("Licensor")
+
+This license applies to the source code, compiled files, assets, and
+documentation of String Dupers Return (the "Mod"), in whole or in part and in
+any form, including source, compiled, decompiled, or obfuscated form.
+
+A "Modified Version" means any work that is based on, derived from, or
+contains any part of the Mod. This includes a changed copy of the Mod, a
+fork, a port to another Minecraft version or mod loader, a rewrite or
+translation that closely follows the Mod's code or structure, and any other
+project into which you copy code, assets, or other portions of the Mod.
+Copyright does not protect ideas, so independently written code that merely
+offers similar features is not a Modified Version.
+
+The Mod and Modified Versions are together called the "Work". Every
+reference in this license to the Work includes any portion of it.
+
+By using, copying, modifying, or distributing the Work, you accept this
+license. If you do not accept it, you have no permission to do any of those
+things.
+
+
+1. WHAT YOU MAY DO
+
+You may, free of charge and worldwide:
+
+  a) Use and run the Work for any purpose, including on servers, networks,
+     and communities that earn money (see Section 3).
+
+  b) Study and modify the Work, and make private copies for your own use.
+
+  c) Redistribute the Work, modified or unmodified, to others, provided you
+     follow Sections 2 and 4.
+
+  d) Include the unmodified Mod in modpacks under Section 2A. A Modified
+     Version may be included in a modpack only if the modpack is not
+     commercially distributed under Section 2.
+
+
+2. NO COMMERCIAL REDISTRIBUTION
+
+Except as allowed by Section 2A, you may not sell, license for a fee, or
+otherwise earn revenue from redistributing the Work (modified or not).
+"Earning revenue from redistributing" includes, without limitation:
+
+  a) Charging money for the Work or for access to a download of it.
+
+  b) Hosting a download page, mirror, repost, or listing of the Work that
+     earns advertising revenue, affiliate revenue, or any other revenue for
+     you, including through ad-supported link shorteners, "wait" pages, or
+     monetized posts.
+
+  c) Placing the Work behind a paywall, subscription, membership, early
+     access tier, or donation-gated download.
+
+  d) Bundling the Work into a paid product, or a product that is otherwise
+     monetized per download, where the Work is part of what is being
+     offered.
+
+Donations are permitted only if they are voluntary and nothing, including
+earlier or exclusive access to the Work, is given in exchange for them.
+
+This Section does not restrict the Licensor, who may distribute the Work on
+any platform and in any way.
+
+
+2A. MODPACK EXCEPTION FOR THE UNMODIFIED MOD
+
+You may include the unmodified Mod in a modpack, and that modpack may earn
+advertising revenue, including through ad-supported pages and the revenue
+sharing programs of the platform that hosts it, if all of the following are
+true:
+
+  a) The modpack is available to everyone free of charge. It is not sold and
+     is not placed behind a paywall, subscription, membership, early access
+     tier, or donation-gated download, and no one is charged for access to
+     a download of it. (Voluntary donations with nothing given in exchange
+     remain fine.)
+
+  b) The Mod's files are unmodified, and this license and your credit to the
+     Licensor are kept with them.
+
+  c) The Mod is not offered as a separate, standalone download by you in a
+     way that earns you revenue. Standalone reposts of the Mod remain
+     covered by the rest of this Section 2.
+
+This exception does not apply to Modified Versions. A Modified Version may
+never be distributed in a way that earns revenue, including as part of an
+ad-supported modpack, and a modpack that contains a Modified Version gets no
+benefit from this Section 2A.
+
+
+3. SERVERS, VIDEOS, AND OTHER USES THAT ARE ALLOWED
+
+The following are not "redistribution" for the purposes of Section 2, and
+are allowed even if they earn money:
+
+  a) Running the Work (modified or not) on a game server, including one that
+     sells ranks, cosmetics, memberships, or other items, accepts
+     sponsorship, or shows advertising.
+
+  b) Making the Work available to players as needed for them to connect to
+     your server, provided you do not charge specifically for the Work
+     itself, or for access to a download of the Work, separately from
+     general server access.
+
+  c) Creating videos, streams, screenshots, and written content that feature
+     the Work, including monetized content.
+
+  d) Using the Work to create worlds, maps, or other content for use with the
+     Work, and selling or monetizing that content, provided the Work itself
+     is not included in what you sell.
+
+
+4. SHARING MODIFIED VERSIONS (SHARE-ALIKE)
+
+If you distribute a Modified Version, you must:
+
+  a) License it under this same license, with no further restrictions.
+
+  b) Make the complete source code of the Modified Version available to
+     recipients, free of charge, at the time you distribute it.
+
+  c) Keep this license text and all copyright notices with it.
+
+  d) Clearly state that you changed it, and give the date of the changes.
+
+  e) Credit the original Licensor, and do not imply that the Licensor
+     endorses you or your Modified Version.
+
+  f) Not use the Mod's name, logo, or branding as the name of your Modified
+     Version in a way that could mislead people about its origin.
+
+
+5. ORIGINAL AUTHORSHIP AND OTHERS' CODE
+
+The Licensor's rights in the Work are reserved except as granted here. The
+Licensor may release the Work, or any part the Licensor owns, under other
+terms (including paid or dual licenses).
+
+
+6. CONTRIBUTIONS
+
+If you submit a contribution to the Licensor for inclusion in the Mod, you
+license it to the Licensor and to everyone else under this license, and you
+also grant the Licensor the right to relicense it as part of the Mod under
+other terms.
+
+
+7. TERMINATION
+
+If you break this license, your rights under it end automatically. They are
+reinstated if you stop the violation and, in the case of Section 2, return
+any revenue earned from it to the Licensor or remove the infringing
+distribution within 30 days of the Licensor's notice. People who received
+the Work from you keep their rights as long as they follow this license
+themselves.
+
+
+8. NO WARRANTY; LIMITATION OF LIABILITY
+
+THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR
+PURPOSE, AND NON-INFRINGEMENT. TO THE FULLEST EXTENT PERMITTED BY LAW, THE
+LICENSOR IS NOT LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING
+FROM THE WORK OR ITS USE, INCLUDING DATA LOSS OR DAMAGE TO WORLDS OR
+SYSTEMS.
+
+
+9. RELATIONSHIP TO MINECRAFT
+
+The Work is not an official Minecraft product and is not approved by or
+associated with Mojang or Microsoft. This license covers only the Work. It
+does not grant any rights in Minecraft itself, which are governed by the
+Minecraft EULA and Usage Guidelines. You must follow those too.
+
+
+10. GENERAL
+
+If any part of this license is unenforceable, the rest stays in effect. This
+license is the entire agreement about the Work between you and the Licensor
+and is governed by the laws of Australia.
+
+Questions or permission requests: business@novinity.dev

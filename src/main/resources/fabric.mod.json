@@ -11,7 +11,7 @@
   "environment": "*",
   "entrypoints": {
     "main": [
-      "com.novinitygames.stringdupersreturn.StringDupersReturn"
+      "dev.novinity.stringdupersreturn.StringDupersReturn"
     ]
   },
   "mixins": [
