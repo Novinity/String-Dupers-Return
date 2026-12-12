@@ -39,12 +39,17 @@ public class BlockListeners implements Listener {
             Bukkit.getScheduler().runTaskLater(StringDupersReturn.getInstance(), new Runnable() {
                 @Override
                 public void run() {
-                    // Unpower the tripwire and force the block state to update -- this patches the issue where a powered tripwire prevented string from continuing to duplicate.
-                    tripwire.setPowered(false);
-                    event.getToBlock().setBlockData(tripwire, true);
+                    if (!(event.getToBlock().getBlockData() instanceof Tripwire t2)) return;
+                    // Toggle the tripwire and force the block state to update -- this patches the issue where a powered tripwire prevented string from continuing to duplicate.
+                    if (t2.isPowered()) {
+                        t2.setPowered(false);
+                    } else {
+                        t2.setPowered(true);
+                    }
+                    event.getToBlock().setBlockData(t2, true);
                     event.getToBlock().getState().update(true);
                 }
-            }, 5L);
+            }, 1L);
         } catch (Exception e) {
         }
     }
